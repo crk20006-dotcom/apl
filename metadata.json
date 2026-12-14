@@ -1,0 +1,6 @@
+{
+  "name": "AURA AI",
+  "description": "Native Android personal AI assistant powered by NVIDIA NIM, real-time native Android voice conversation, local Room memory, and a cosmic AMOLED interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
